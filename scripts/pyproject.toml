@@ -1,0 +1,19 @@
+[project]
+name = "antialgorithm"
+version = "0.1.0"
+description = "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+# check.py renders SVGs with the rsvg-convert binary when it is on PATH.
+# Without it, check.py falls back to cairosvg, which also needs the cairo
+# system library.
+cairo = ["cairosvg"]
+
+[tool.uv]
+# These are standalone scripts, not an installable package.
+package = false
