@@ -9,11 +9,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# check.py renders SVGs with the rsvg-convert binary when it is on PATH.
-# Without it, check.py falls back to cairosvg, which also needs the cairo
-# system library.
 cairo = ["cairosvg"]
 
 [tool.uv]
-# These are standalone scripts, not an installable package.
 package = false

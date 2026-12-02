@@ -24,12 +24,12 @@ Both rows came from the same prompt: `Design a poster for a music festival as a 
 
 The [skills](https://github.com/vercel-labs/skills) CLI puts it where your agent reads skills, for Codex, Cursor, OpenCode, Claude Code and others:
 
-#### `npm` Installation
 ```
 npx skills add mankidev/antialgorithm
 ```
 
-#### `bun` Installation
+With bun:
+
 ```
 bunx --bun skills add mankidev/antialgorithm
 ```
@@ -46,7 +46,7 @@ In Claude Code it also installs as a plugin (on versions before 2.1.275, run `/p
 /plugin install antialgorithm --marketplace mankidev/antialgorithm
 ```
 
-The scripts need Python 3.12 or later. `check.py` also needs numpy, Pillow and `rsvg-convert` (or the cairosvg package).
+The scripts need Python 3. `check.py` also needs numpy, Pillow and `rsvg-convert` (or the cairosvg package).
 
 ### Installing the script dependencies
 
@@ -55,10 +55,10 @@ The packages are listed in `scripts/pyproject.toml`. With [uv](https://docs.astr
 ```
 uv venv
 source .venv/bin/activate
-cd scripts && uv sync --extra cairo && cd -
+uv pip install -r scripts/pyproject.toml --extra cairo
 ```
 
-Note: `cairosvg` also needs the cairo system library. You can find more details about its installation [here](https://github.com/Kozea/CairoSVG)
+`cairosvg` also needs the cairo system library, see [CairoSVG](https://github.com/Kozea/CairoSVG).
 
 ## Scripts
 
