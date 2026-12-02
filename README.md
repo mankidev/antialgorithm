@@ -28,6 +28,12 @@ The [skills](https://github.com/vercel-labs/skills) CLI puts it where your agent
 npx skills add mankidev/antialgorithm
 ```
 
+With bun:
+
+```
+bunx --bun skills add mankidev/antialgorithm
+```
+
 Or clone it into your agent's skills folder:
 
 ```
@@ -41,6 +47,18 @@ In Claude Code it also installs as a plugin (on versions before 2.1.275, run `/p
 ```
 
 The scripts need Python 3. `check.py` also needs numpy, Pillow and `rsvg-convert` (or the cairosvg package).
+
+### Installing the script dependencies
+
+The packages are listed in `scripts/pyproject.toml`. With [uv](https://docs.astral.sh/uv/):
+
+```
+uv venv
+source .venv/bin/activate
+uv pip install -r scripts/pyproject.toml --extra cairo
+```
+
+`cairosvg` also needs the cairo system library, see [CairoSVG](https://github.com/Kozea/CairoSVG).
 
 ## Scripts
 
