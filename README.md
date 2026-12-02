@@ -25,24 +25,24 @@ Both rows came from the same prompt: `Design a poster for a music festival as a 
 The [skills](https://github.com/vercel-labs/skills) CLI puts it where your agent reads skills, for Codex, Cursor, OpenCode, Claude Code and others:
 
 #### `npm` Installation
-```commandline
+```
 npx skills add mankidev/antialgorithm
 ```
 
 #### `bun` Installation
-```commandline
+```
 bunx --bun skills add mankidev/antialgorithm
 ```
 
 Or clone it into your agent's skills folder:
 
-```commandline
+```
 git clone https://github.com/mankidev/antialgorithm <skills folder>/antialgorithm
 ```
 
 In Claude Code it also installs as a plugin (on versions before 2.1.275, run `/plugin marketplace add mankidev/antialgorithm` first):
 
-```commandline
+```
 /plugin install antialgorithm --marketplace mankidev/antialgorithm
 ```
 
@@ -52,10 +52,10 @@ The scripts need Python 3.12 or later. `check.py` also needs numpy, Pillow and `
 
 The packages are listed in `scripts/pyproject.toml`. With [uv](https://docs.astral.sh/uv/):
 
-```commandline
+```
 uv venv
 source .venv/bin/activate
-cd scripts && uv sync --extra cairo cd -
+cd scripts && uv sync --extra cairo && cd -
 ```
 
 Note: `cairosvg` also needs the cairo system library. You can find more details about its installation [here](https://github.com/Kozea/CairoSVG)

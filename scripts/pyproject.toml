@@ -1,8 +1,7 @@
 [project]
 name = "antialgorithm"
-version = "0.1.0"
 description = "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI."
-requires-python = ">=3.12"
+requires-python = ">=3"
 dependencies = [
     "numpy",
     "Pillow",
