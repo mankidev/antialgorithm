@@ -58,6 +58,8 @@ source .venv/bin/activate
 uv pip install -r scripts/pyproject.toml --extra cairo
 ```
 
+On Windows, activate with `.venv\Scripts\activate` instead of the second line.
+
 `cairosvg` also needs the cairo system library, see [CairoSVG](https://github.com/Kozea/CairoSVG).
 
 ### Only when you ask for it
