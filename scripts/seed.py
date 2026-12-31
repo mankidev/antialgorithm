@@ -22,7 +22,8 @@ def load_recent(seeds=12):
 
 
 def pick(axis, items):
-    avoid = set(RECENT.get(axis, [])[: len(items) // 2])
+    recent = [v for v in RECENT.get(axis, []) if v in items]
+    avoid = set(recent[: len(items) // 2])
     fresh = [i for i in items if i not in avoid]
     return rng.choice(fresh or items)
 
